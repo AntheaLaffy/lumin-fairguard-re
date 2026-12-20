@@ -1,5 +1,7 @@
 # 时叶 · Chronoleaf
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > 让《绿梦：时空之声》在 Linux 上生长。
 
 时叶是《绿梦：时空之声》的 Linux 启动与兼容性适配项目。当前第一阶段通过 Lutris 运行官方 Windows 游戏，解决启动、登录、画面和操作问题；后续原生重写范围聚焦启动器，游戏引擎、玩法和业务通信继续由官方客户端负责。
@@ -65,3 +67,7 @@ bash ./install.sh "$HOME/Downloads/你的官方B站安装包.exe"
 已恢复的 IL2CPP 符号、热更 DLL、配置、资源与登录协议属于兼容性调查资料，运行本安装方案不需要先复现这些逆向步骤。
 
 > 注：`recon/il2cpp_verified/script.json` 超过 GitHub 100 MB 单文件限制，仓库内为 `script.json.gz`（gzip -9，约 8 MB），本地用 `gunzip -c` 还原。
+
+## 许可证
+
+本仓库中的原创代码与文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可，详见 [LICENSE](LICENSE)。
